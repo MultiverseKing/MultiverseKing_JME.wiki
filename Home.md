@@ -1,1 +1,1 @@
-Welcome to the MultiverseKing_JME wiki!
+Welcome to the MultiverseKing - JME wiki!
