@@ -12,7 +12,7 @@ MultiverKing : undefined.
 - y => Minor version, incremented on sub-milestone completed (aka : BattleMap imp, AssetLoading imp, etc...)
 - z => Patch version, increment on issue closed (aka : major bug correction, unstable imp, huge API change)
 - w => Minor-Patch version, increment on change not related to other. (aka : minor bug fix, minor unstable imp)
-- versionType => represent the devellopement build currently used.
+- versionType => represent the development build currently used.
 
 #####New System : 
 HexGridAPI_v.0.1.4.preAlpha
@@ -21,10 +21,10 @@ MultiverKing_undefined.
 
 ######Explanation : 
 - InpectedProject_version.x.y.z.versionType
-- x => MAJOR version when incompatible API changes (aka : incremented if only backwards compatible bug fixes are introduced)
-- y => MINOR version with added functionality having backwards-compatible manner
-- z => PATCH version backwards-compatible bug fixes.
-- versionType => represent the devellopement build currently used.
+- x => MAJOR version when incompatible API changes (aka : incremented if any backwards incompatible changes are introduced )
+- y => MINOR version with added functionality having backwards-compatible manner (aka : incremented if new, backwards compatible functionality is introduced)
+- z => PATCH version backwards-compatible bug fixes. (aka : ...)
+- versionType => represent the development build currently used.
 
 #####Additional info
 The new versionning system is based on [Semantic Versioning 2.0.0](http://semver.org/spec/v2.0.0.html)
