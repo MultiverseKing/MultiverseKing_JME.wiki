@@ -21,10 +21,10 @@ MultiverKing_undefined.
 
 ######Explanation : 
 - InpectedProject_version.x.y.z.versionType
-- x => MAJOR version when incompatible API changes (aka : incremented if any backwards incompatible changes are introduced )
-- y => MINOR version with added functionality having backwards-compatible manner (aka : incremented if new, backwards compatible functionality is introduced)
-- z => PATCH version backwards-compatible bug fixes. (aka : ...)
-- versionType => represent the development build currently used.
+- x => MAJOR version when incompatible API changes (aka : incremented if any backwards incompatible changes are introduced ) (represent the 'y' explanation on the old system)
+- y => MINOR version with added functionality having backwards-compatible manner (aka : incremented if new, backwards compatible functionality is introduced) (represent the 'z' explanation on the old system)
+- z => PATCH version backwards-compatible bug fixes. (aka : ...) (represent the 'w' explanation on the old system)
+- versionType => represent the development build currently used. (represent the 'x' explanation on the old system)
 
 #####Additional info
 The new versionning system is based on [Semantic Versioning 2.0.0](http://semver.org/spec/v2.0.0.html)
