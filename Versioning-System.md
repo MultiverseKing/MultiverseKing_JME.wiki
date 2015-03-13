@@ -14,10 +14,10 @@ MultiverKing : undefined.
 - w => Minor-Patch version, increment on change not related to other. (aka : minor bug fix, minor unstable imp)
 - versionType => represent the development build currently used.
 
-#####New System : 
-HexGridAPI_v.0.1.4.preAlpha
-HexGridEditor_v.0.2.1.preAlpha
-MultiverKing_undefined.
+#####New System :  
+HexGridAPI_v.0.1.4.preAlpha  
+HexGridEditor_v.0.2.1.preAlpha  
+MultiverKing_undefined.  
 
 ######Explanation : 
 - InpectedProject_version.x.y.z.versionType
