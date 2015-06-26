@@ -2,9 +2,9 @@
 The repository contain 3 project each having they own version management.
 
 ##### System :  
-HexGridAPI_v.0.1.4.preAlpha  
-HexGridEditor_v.0.2.1.preAlpha  
-MultiverKing_undefined.  
+MultiverseKingCore_v.0.1.4.preAlpha  
+MultiverseKingEditor_v.0.2.1.preAlpha  
+MultiverseKingGame_undefined.  
 
 ######Explanation : 
 - InpectedProject_version.x.y.z.versionType
