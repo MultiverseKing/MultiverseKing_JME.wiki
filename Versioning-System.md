@@ -1,9 +1,11 @@
 ####How the repository work
-The repository contain 3 project each having they own version management.
+The repository contain 5 project each having they own version management.
 
-##### System :  
+##### Projects :  
 MultiverseKingCore_v.0.1.4.preAlpha  
 MultiverseKingEditor_v.0.2.1.preAlpha  
+MultiverseKingAssets v.1.0.0_pre-Alpha  
+MultiverseKingEditorAssets_v.1.0.0.preAlpha  
 MultiverseKingGame_undefined.  
 
 ######Explanation : 
