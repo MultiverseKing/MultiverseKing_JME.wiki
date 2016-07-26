@@ -9,11 +9,13 @@ MultiverseKingEditorAssets_v.1.0.0.preAlpha
 MultiverseKingGame_undefined.  
 
 ######Explanation : 
-- InpectedProject_version.x.y.z.versionType
-- x => MAJOR version with incompatible API changes (aka : incremented if any backwards incompatible changes are introduced )
-- y => MINOR version with added functionality having backwards-compatible manner (aka : incremented if new, backwards compatible functionality is introduced)
-- z => PATCH version backwards-compatible bug fixes. (aka : ...)
+- **InpectedProject_v.X.Y.Z.VersionType**
+- X => MAJOR version with incompatible API changes ( Incremented when major feature is/are introduced )
+- y => MINOR version with added functionality having backwards-compatible manner
+- z => PATCH version backwards-compatible bug fixes.
 - versionType => represent the development build currently used.
 
 #####Additional info
 Versionning system is based on [Semantic Versioning 2.0.0](http://semver.org/spec/v2.0.0.html)
+
+PS : As all projects are on Alpha X and Y currently have not backward compatibility.
